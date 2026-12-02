@@ -19,12 +19,12 @@ export default function BehindTheCamera() {
         </div>
 
         <div className={styles.content}>
-          <div className={styles.text}>
-            <p className={styles.introduction}>
-              Ten years ago, I picked up a camera because I wanted to
-              create images that felt different from everyday photographs.
-            </p>
+          <p className={styles.introduction}>
+            Ten years ago, I picked up a camera because I wanted to
+            create images that felt different from everyday photographs.
+          </p>
 
+          <div className={styles.bodyText}>
             <p>
               Today, my work focuses on contemporary portrait photography
               shaped by natural light, thoughtful composition and a calm
@@ -43,7 +43,7 @@ export default function BehindTheCamera() {
               alt="Portrait of Ralf Faber"
               width={1200}
               height={1500}
-              sizes="(max-width: 900px) 100vw, 45vw"
+              sizes="(max-width: 900px) 45vw, 35vw"
               className={styles.portraitImage}
             />
           </div>
