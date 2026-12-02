@@ -111,7 +111,7 @@
   }
 }
 
-/* Uitsluitend op telefoon (640px en smaller): ruime tekst links (60%) en portret rechts (40%) */
+/* Uitsluitend op telefoon (640px en smaller): gebalanceerde 55% tekst / 45% foto */
 @media (max-width: 640px) {
   .section {
     margin-top: 110px;
@@ -126,7 +126,7 @@
   }
 
   .content {
-    grid-template-columns: 1.45fr 0.85fr;
+    grid-template-columns: 1.25fr 1fr;
     column-gap: 12px;
     row-gap: 24px;
     align-items: start;
@@ -144,15 +144,16 @@
   }
 
   .bodyText p {
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     line-height: 1.65;
   }
 
   .portraitWrap {
     grid-column: 2;
     grid-row: 2;
-    width: 100%;
+    width: calc(100% + 14px);
     min-width: 0;
+    margin-right: -14px;
     justify-self: end;
   }
 }
