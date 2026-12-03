@@ -26,16 +26,26 @@ export default function BehindTheCamera() {
 
           <div className={styles.bodyText}>
             <p>
-              Today, my work focuses on contemporary portrait photography
-              shaped by natural light, thoughtful composition and a calm
-              approach to direction.
+              What began as a way to share snapshots of my life with friends
+              quickly turned into an obsession with light and composition.
+              Inspired by other photographers, I started waking up at 4 a.m.
+              for sunrise shoots and investing in my own lighting gear.
             </p>
 
             <p>
-              Based in the Netherlands and available for portrait, fashion
-              and commercial commissions.
+              Soon, requests for shoots and events started coming in, allowing
+              me to upgrade my equipment. Everything changed when I lost my
+              administrative job after mentioning I was looking for a new
+              challenge.
             </p>
           </div>
+
+          <p className={styles.closingText}>
+            Photography instantly went from a side passion to my full-time
+            livelihood. I hit the streets to offer introductory portrait
+            sessions, building my network and experience from the ground up
+            while diving deep into posing and fashion photography.
+          </p>
 
           <div className={styles.portraitWrap}>
             <Image

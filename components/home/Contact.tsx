@@ -14,7 +14,8 @@ export default function Contact() {
 
           <div className={styles.bottom}>
             <p>
-              Portrait, fashion and commercial photography in the Netherlands.
+              Portrait, fashion and commercial photography
+              <span style={{ display: "block" }}>in the Netherlands.</span>
             </p>
 
             <div className={styles.links}>
