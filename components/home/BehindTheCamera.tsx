@@ -24,6 +24,17 @@ export default function BehindTheCamera() {
             create images that felt different from everyday photographs.
           </p>
 
+          <div className={styles.portraitWrap}>
+            <Image
+              src="/images/about/Website-portret.jpg"
+              alt="Portrait of Ralf Faber"
+              width={1200}
+              height={1500}
+              sizes="(max-width: 640px) 185px, 430px"
+              className={styles.portraitImage}
+            />
+          </div>
+
           <div className={styles.bodyText}>
             <p>
               What began as a way to share snapshots of my life with friends
@@ -38,24 +49,13 @@ export default function BehindTheCamera() {
               administrative job after mentioning I was looking for a new
               challenge.
             </p>
-          </div>
 
-          <p className={styles.closingText}>
-            Photography instantly went from a side passion to my full-time
-            livelihood. I hit the streets to offer introductory portrait
-            sessions, building my network and experience from the ground up
-            while diving deep into posing and fashion photography.
-          </p>
-
-          <div className={styles.portraitWrap}>
-            <Image
-              src="/images/about/Website-portret.jpg"
-              alt="Portrait of Ralf Faber"
-              width={1200}
-              height={1500}
-              sizes="(max-width: 900px) 45vw, 35vw"
-              className={styles.portraitImage}
-            />
+            <p>
+              Photography instantly went from a side passion to my full-time
+              livelihood. I hit the streets to offer introductory portrait
+              sessions, building my network and experience from the ground up
+              while diving deep into posing and fashion photography.
+            </p>
           </div>
         </div>
       </Container>
