@@ -30,9 +30,7 @@
 }
 
 /* =========================================================
-   SERIE 1 (11 t/m 14):
-   - Afstand tussen 10 en 11 gelijk getrokken met de rest
-   - Foto 14 vergroot
+   SERIE 1 (11 t/m 14) in Fashion & Portrait
    ========================================================= */
 .gallery .figure.featureLeft {
   grid-column: 3 / 11;
@@ -77,7 +75,7 @@
 }
 
 /* =========================================================
-   SERIE 2 (15 t/m 18): Verspringend 2x2 grid
+   SERIE 2 (15 t/m 18) in Fashion & Portrait
    ========================================================= */
 .gallery .figure.staggerLeft {
   grid-column: 3 / 7;
@@ -97,6 +95,87 @@
 
 .gallery .figure.staggerRight + .figure.staggerLeft + .figure.staggerRight {
   margin-top: -54px;
+}
+
+/* =========================================================
+   PUBLISHED WORK: Editorial 2-koloms magazine-design
+   ========================================================= */
+.gallery .figure.publicationFeature {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin: 0;
+}
+
+.gallery .figure.publicationItem {
+  grid-column: 2 / 12;
+  width: min(1120px, 100%);
+  margin-inline: auto;
+  padding-top: 64px;
+  border-top: 1px solid rgba(30, 30, 30, 0.12);
+  display: grid;
+  grid-template-columns: minmax(260px, 0.9fr) minmax(0, 1.1fr);
+  column-gap: clamp(32px, 5vw, 72px);
+  row-gap: 28px;
+  align-items: center;
+}
+
+.gallery .figure.publicationItem .imageButton {
+  width: 100%;
+}
+
+.publicationDetails {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  text-align: left;
+}
+
+.publicationEyebrow {
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.publicationTitle {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.4vw, 3.4rem);
+  font-weight: 400;
+  line-height: 0.96;
+  letter-spacing: -0.03em;
+  color: var(--foreground);
+}
+
+.publicationDescription {
+  max-width: 500px;
+  color: var(--muted);
+  font-size: clamp(0.95rem, 1.05vw, 1.05rem);
+  line-height: 1.8;
+}
+
+.externalLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  padding: 12px 22px;
+  border: 1px solid var(--foreground);
+  color: var(--foreground);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition:
+    background-color 300ms ease,
+    color 300ms ease;
+}
+
+.externalLink:hover {
+  background-color: var(--foreground);
+  color: var(--background);
 }
 
 .imageButton {
@@ -148,6 +227,17 @@
 
 .imageButton:hover .imageOverlay {
   opacity: 1;
+}
+
+/* Geen donkere waas en geen inzoomen op Published Work */
+.publicationFeature .imageOverlay,
+.publicationItem .imageOverlay {
+  display: none;
+}
+
+.publicationFeature .imageButton:hover .image,
+.publicationItem .imageButton:hover .image {
+  transform: none;
 }
 
 .imageButton:focus-visible {
@@ -262,11 +352,11 @@
   cursor: none;
 }
 
-@media (max-width: 700px) {
+@media (max-width: 768px) {
   .gallery {
     display: flex;
     flex-direction: column;
-    gap: 90px;
+    gap: 84px;
   }
 
   .figure,
@@ -286,8 +376,19 @@
     margin-top: 0;
   }
 
-  .figure:first-child {
+  .figure:first-child,
+  .gallery .figure.publicationFeature {
     width: 100%;
+  }
+
+  .gallery .figure.publicationItem {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: calc(100% - 40px);
+    margin-inline: auto;
+    padding-top: 48px;
+    gap: 24px;
   }
 
   .figure.pairLeft .image,

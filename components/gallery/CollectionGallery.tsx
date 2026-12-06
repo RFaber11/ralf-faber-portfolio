@@ -10,12 +10,14 @@ type CollectionGalleryProps = {
   images: PortfolioImage[];
   collectionTitle: string;
   collectionSubtitle: string;
+  eyebrowText?: string;
 };
 
 export default function CollectionGallery({
   images,
   collectionTitle,
   collectionSubtitle,
+  eyebrowText = "Selected collection",
 }: CollectionGalleryProps) {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const touchStartX = useRef<number | null>(null);
@@ -95,6 +97,9 @@ export default function CollectionGallery({
       <div className={styles.gallery}>
         {images.map((image, index) => {
           const layoutClass = image.layout ? styles[image.layout] : "";
+          const hasEditorialDetails = Boolean(
+            image.title || image.description || image.eyebrow || image.externalUrl
+          );
 
           return (
             <figure
@@ -126,9 +131,43 @@ export default function CollectionGallery({
                 </span>
               </button>
 
+              {hasEditorialDetails && (
+                <figcaption className={styles.publicationDetails}>
+                  {image.eyebrow && (
+                    <p className={styles.publicationEyebrow}>
+                      {image.eyebrow}
+                    </p>
+                  )}
+
+                  {image.title && (
+                    <h2 className={styles.publicationTitle}>
+                      {image.title}
+                    </h2>
+                  )}
+
+                  {image.description && (
+                    <p className={styles.publicationDescription}>
+                      {image.description}
+                    </p>
+                  )}
+
+                  {image.externalUrl && (
+                    <a
+                      href={image.externalUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={styles.externalLink}
+                    >
+                      <span>{image.externalLabel || "Read article"}</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                </figcaption>
+              )}
+
               {index === 0 && (
                 <header className={styles.header}>
-                  <p className={styles.eyebrow}>Selected collection</p>
+                  <p className={styles.eyebrow}>{eyebrowText}</p>
 
                   <h1>{collectionTitle}</h1>
 
