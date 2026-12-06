@@ -31,7 +31,7 @@ export type PortfolioCollection = {
 };
 
 export const collections: PortfolioCollection[] = [
-  {
+ {
     id: "collection-01",
     title: "Rotterdam Evenings",
     subtitle: "Portraits shaped by light, architecture and atmosphere.",
@@ -40,6 +40,7 @@ export const collections: PortfolioCollection[] = [
       { src: "/images/collections/collection-01/01.jpg", alt: "" },
       { src: "/images/collections/collection-01/02.jpg", alt: "" },
       { src: "/images/collections/collection-01/03.jpg", alt: "" },
+      { src: "/images/collections/collection-01/04.jpg", alt: "" },
     ],
   },
 
