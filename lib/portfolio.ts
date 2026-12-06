@@ -119,7 +119,7 @@ export const collections: PortfolioCollection[] = [
         src: "/images/collections/collection-published/03.jpg",
         alt: "Vincera interview: De fotograaf in Dordrecht die alles durft",
         layout: "publicationItem",
-        eyebrow: "Online Editorial Feature",
+        eyebrow: "Online Blog Feature",
         title: "VINCERA",
         description:
           "Vincera is a brand that stands for pursuing greatness by chasing dreams and overcoming challenges. They featured me in an article in which my photography journey got recognized. I felt humbled by the words written about me.",
