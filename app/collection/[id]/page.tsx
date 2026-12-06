@@ -72,13 +72,21 @@ export default async function CollectionPage({
             data-cursor="Open"
           >
             <div className={styles.nextImageWrap}>
-              <Image
+                                          <Image
                 src={nextCollection.cover}
                 alt={nextCollection.title}
                 fill
                 sizes="(max-width: 700px) 100vw, 90vw"
                 className={styles.nextImage}
+                style={{
+                  objectFit: "cover",
+                  objectPosition:
+                    nextCollection.id === "published-work"
+                      ? "center 0%"
+                      : "center",
+                }}
               />
+
 
               <div className={styles.nextOverlay} />
 

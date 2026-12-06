@@ -98,6 +98,7 @@ export const collections: PortfolioCollection[] = [
     title: "Published Work",
     subtitle: "Publications and features showcasing my photography.",
     cover: "/images/collections/collection-published/Selfie-publishedwork.jpg",
+
     images: [
       {
         src: "/images/collections/collection-published/0.jpg",
@@ -121,7 +122,7 @@ export const collections: PortfolioCollection[] = [
         title: "VINCERA",
         description:
           "Vincera is a brand that stands for pursuing greatness by chasing dreams and overcoming challenges. They featured me in an article in which my photography journey got recognized. I felt humbled by the words written about me.",
-        externalUrl: "https://vncra.com",
+        externalUrl: "https://blog.vncra.com/post/fotograaf-ralf-faber-durft-alles",
         externalLabel: "Read full article on Vincera",
       },
            {
