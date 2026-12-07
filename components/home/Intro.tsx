@@ -6,8 +6,8 @@ export default function Intro() {
     <section className={styles.section}>
       <Container>
         <p className={styles.text}>
-          Creating contemporary portrait photography with an editorial eye,
-          balancing natural light, composition and atmosphere.
+          Creating contemporary portraits with a focus on light, composition and atmosphere.
+
         </p>
       </Container>
     </section>
