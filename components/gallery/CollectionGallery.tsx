@@ -97,6 +97,7 @@ export default function CollectionGallery({
       <div className={styles.gallery}>
         {images.map((image, index) => {
           const layoutClass = image.layout ? styles[image.layout] : "";
+          const isVideo = image.src.toLowerCase().endsWith(".mp4");
           const hasEditorialDetails = Boolean(
             image.title || image.description || image.eyebrow || image.externalUrl
           );
@@ -106,30 +107,47 @@ export default function CollectionGallery({
               className={`${styles.figure} ${layoutClass}`}
               key={image.src}
             >
-              <button
-                type="button"
-                className={styles.imageButton}
-                onClick={() => setActiveIndex(index)}
-                aria-label={`Open image ${index + 1} of ${collectionTitle}`}
-                data-cursor="View"
-              >
-                <Image
-                  src={image.src}
-                  alt={
-                    image.alt ||
-                    `${collectionTitle}, image ${index + 1}`
-                  }
-                  width={1800}
-                  height={2400}
-                  sizes="(max-width: 768px) 100vw, 88vw"
-                  className={styles.image}
-                />
+              {isVideo ? (
+                <div className={styles.videoWrap}>
+                  <video
+                    src={image.src}
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    controls
+                    preload="metadata"
+                    aria-label={image.alt || `${collectionTitle} video`}
+                    className={styles.video}
+                  />
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  className={styles.imageButton}
+                  onClick={() => setActiveIndex(index)}
+                  aria-label={`Open image ${index + 1} of ${collectionTitle}`}
+                  data-cursor="View"
+                >
+                  <Image
+                    src={image.src}
+                    alt={
+                      image.alt ||
+                      `${collectionTitle}, image ${index + 1}`
+                    }
+                    width={1800}
+                    height={2400}
+                    sizes="(max-width: 768px) 100vw, 88vw"
+                    className={styles.image}
+                  />
 
-                <span className={styles.imageOverlay} aria-hidden="true">
-                  <span>View</span>
-                  <span>↗</span>
-                </span>
-              </button>
+                  <span className={styles.imageOverlay} aria-hidden="true">
+                    <span>View</span>
+                    <span>↗</span>
+                  </span>
+                </button>
+              )}
+
 
               {hasEditorialDetails && (
                 <figcaption className={styles.publicationDetails}>

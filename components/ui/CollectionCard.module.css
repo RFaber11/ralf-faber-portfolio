@@ -18,26 +18,18 @@
 }
 
 /* Tweeluik voor Published Work op de hoofdpagina */
-.publishedDuo {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-  align-items: stretch;
-}
 
 .naturalRatio .imageWrap {
-  width: 100%;
+  width: 60%;
   min-height: 0;
-  background: #d8d5ce;
+  background: transparent;
 }
 
-.duoImage {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  will-change: transform;
-  transition: transform 1s cubic-bezier(0.2, 0.7, 0.2, 1);
+.naturalRatio .image {
+  position: relative !important;
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain;
 }
 
 .image {

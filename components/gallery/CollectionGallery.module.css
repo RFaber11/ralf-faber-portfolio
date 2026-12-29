@@ -178,6 +178,28 @@
   color: var(--background);
 }
 
+/* =========================================================
+   STUDIO VIDEO SLIDESHOW (onderaan collectie)
+   ========================================================= */
+.gallery .figure.videoFull {
+  grid-column: 3 / 11;
+  width: 100%;
+  margin: 24px auto 0;
+}
+
+.videoWrap {
+  width: 100%;
+  overflow: hidden;
+  background: #141414;
+}
+
+.video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
 .imageButton {
   position: relative;
   display: block;
@@ -358,6 +380,13 @@
     flex-direction: column;
     gap: 84px;
   }
+
+  .gallery .figure.videoFull {
+  width: calc(100% - 40px);
+  margin-inline: auto;
+  margin-top: 0;
+  }
+
 
   .figure,
   .figure:first-child,

@@ -6,7 +6,8 @@ export type PortfolioImageLayout =
   | "staggerLeft"
   | "staggerRight"
   | "publicationFeature"
-  | "publicationItem";
+  | "publicationItem"
+  | "videoFull";
 
 export type PortfolioImage = {
   src: string;
@@ -78,6 +79,8 @@ export const collections: PortfolioCollection[] = [
       { src: "/images/collections/collection-03/07.jpg", alt: "" },
       { src: "/images/collections/collection-03/08.jpg", alt: "" },
       { src: "/images/collections/collection-03/09.jpg", alt: "" },
+      { src: "/images/collections/collection-03/09-1.jpg", alt: "" },
+      { src: "/images/collections/collection-03/09-2.jpg", alt: "" },
       { src: "/images/collections/collection-03/10.jpg", alt: "" },
 
       // Serie 1 (11 t/m 14)
@@ -91,16 +94,25 @@ export const collections: PortfolioCollection[] = [
       { src: "/images/collections/collection-03/16.jpg", alt: "", layout: "staggerRight" },
       { src: "/images/collections/collection-03/17.jpg", alt: "", layout: "staggerLeft" },
       { src: "/images/collections/collection-03/18.jpg", alt: "", layout: "staggerRight" },
+
+      // Studio video slideshow
+      {
+        src: "/images/collections/collection-03/studio-slide.mp4",
+        alt: "Studio portrait photography slideshow by Ralf Faber",
+        layout: "videoFull",
+      },
     ],
   },
 
-    {
+
+  {
     id: "published-work",
     title: "Published Work",
     subtitle: "Publications and features showcasing my photography.",
-    cover: "/images/collections/collection-published/Selfie-publishedwork.jpg",
-
+    cover: "/images/collections/collection-published/kleurachtergrond-krant.jpg",
+    coverPosition: "center 0%",
     images: [
+
       {
         src: "/images/collections/collection-published/0.jpg",
         alt: "Recent publication featuring photography by Ralf Faber",
